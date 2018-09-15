@@ -1,1 +1,1 @@
-Welcome to the ps-ducky wiki!
+Check out the video :- https://www.youtube.com/watch?v=EZ2LUCqHVOU
